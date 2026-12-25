@@ -1,12 +1,3 @@
-# Hello! 👋
-### Here is what I'm doing right now:
+<p><a href="https://studio.sudeeptobose.com"><img src="art/room.webp" width="100%" align="top" alt="Sudeepto Bose. I build 3D things for the browser. A low-poly Sudeepto falls asleep on a red sofa, and the sofa falls asleep too."></a><a href="https://blurt-spray-can.vercel.app"><img src="art/tv-blurt.webp" width="50%" align="top" alt="A TV playing BLURT, a spray can you can paint a wall with"></a><a href="https://dhok-dhok.vercel.app"><img src="art/tv-dhok.webp" width="50%" align="top" alt="A TV playing Dhok Dhok, a made-up soda brand"></a><a href="https://medusa-one-cell.vercel.app"><img src="art/tv-medusa.webp" width="50%" align="top" alt="A TV playing Medusa, one cell that becomes a jellyfish"></a><a href="https://twelve-lanterns-ashen.vercel.app"><img src="art/tv-lanterns.webp" width="50%" align="top" alt="A TV playing Twelve Lanterns, a walk in snow"></a><a href="https://choukath.vercel.app"><img src="art/tv-choukath.webp" width="50%" align="top" alt="A TV playing Choukath, a window into each home"></a><a href="https://host-it-smells-blood.vercel.app"><img src="art/tv-host.webp" width="50%" align="top" alt="A TV playing Host, it smells blood"></a><a href="https://studio.sudeeptobose.com"><img src="art/tape-studio.webp" width="50%" align="top" alt="Studio: studio.sudeeptobose.com"></a><a href="https://sudeeptobose.com"><img src="art/tape-portfolio.webp" width="50%" align="top" alt="Portfolio: sudeeptobose.com"></a><a href="https://www.instagram.com/reallytiredstudios/"><img src="art/tape-instagram.webp" width="50%" align="top" alt="Drawings: @reallytiredstudios on Instagram"></a><a href="mailto:hello@sudeeptobose.com"><img src="art/tape-hi.webp" width="50%" align="top" alt="Say hi: hello@sudeeptobose.com"></a></p>
 
-
-- 🔭 I’m currently working on ... Project with ThreeJS
-- 🌱 I’m currently learning ... ThreeJS
-- 👯 I’m looking to collaborate on ... UI/UX
-- 🤔 I’m looking for help with ... Node JS
-- 💬 Ask me about ... Anything
-- 📫 Say Hi!: ... [Twitter](https://twitter.com/Sudeepto10)
-- 😄 Pronouns: ... He/Him
-- ⚡ Fun fact: ... I like to draw, but I'm usually [really tired](https://www.instagram.com/reallytiredstudios/) after work 😫 
+<p align="center"><sub>Every TV is a real site. Click one to change the channel.</sub></p>
