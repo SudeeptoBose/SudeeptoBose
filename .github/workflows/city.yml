@@ -1,7 +1,7 @@
 name: Turn the lights on
 on:
   schedule:
-    - cron: '17 19 * * *' # just after 1 AM in Dhaka
+    - cron: '17 0,14 * * *' # 6:17 AM and 8:17 PM in Dhaka
   workflow_dispatch:
   push:
     branches: [main]
